@@ -1,0 +1,181 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Vishak P — Digital Marketing & AI Video</title>
+<style>
+@font-face{font-family:G;src:url(space-grotesk-latin-500-normal.woff2)}@font-face{font-family:G;font-weight:bold;src:url(space-grotesk-latin-700-normal.woff2)}
+*{box-sizing:border-box}body{margin:auto;width:min(89%,1380px);font:500 17px G,Arial;background:#f7f5ee;color:#181818;--red:#ff582c}header,footer,nav,main,.row{display:flex;align-items:center;justify-content:space-between}header,footer{height:94px;border-bottom:1px solid #cdcac3}footer{border-top:1px solid #cdcac3;border-bottom:none}button,a{font:inherit;cursor:pointer;color:inherit;background:none;border:none;text-decoration:none;padding:0}button:hover,a:hover{color:#bd3815}nav{gap:3vw;font-size:15px}nav button.active{box-shadow:0 3px var(--red);padding:8px 0}.logo{font:bold 35px G;letter-spacing:-4px}span{color:var(--red)}.pill,.primary{padding:14px 23px;border-radius:50px;border:1px solid;font-size:16px;font-weight:bold;display:inline-block}.primary{background:#161616;color:white;border-color:#161616}.primary:hover,.pill:hover{background:var(--red);color:#111;border-color:var(--red)}
+main{min-height:calc(100svh - 188px);padding:5vh 0;gap:2%}article{width:53%}aside{width:45%;position:relative;transition:width .5s}#stage{position:relative;aspect-ratio:1;background:var(--red);border-radius:50%;overflow:hidden;width:94%;margin:auto}canvas,#portrait{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}#hint{position:absolute;top:7%;left:-4%;background:white;border:2px solid;border-radius:24px 24px 2px 24px;padding:12px 20px;font-weight:bold;transform:rotate(-7deg);box-shadow:3px 4px;max-width:50%}#hint:hover{color:black;transform:rotate(-3deg)}.star{position:absolute;right:2%;top:2%;font:5vw Arial;animation:spin 16s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}h1,h2,h3,p{margin:0}h1,h2{font-size:min(10.7vw,165px);letter-spacing:-.085em;line-height:1.05;margin:16px 0 20px}h2{font-size:min(6.1vw,90px)}h3{font-size:clamp(21px,2.25vw,36px);letter-spacing:-.05em;line-height:1.17}small,footer{font: bold 12px monospace;letter-spacing:1.2px;text-transform:uppercase}p{line-height:1.55;color:#52514e;margin:20px 0 30px;max-width:482px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap}footer button{font:24px Arial;border:1px solid #aaa;border-radius:50%;width:46px;height:46px}.row{gap:12px}.bars{display:flex;gap:6px}.bars i{width:36px;height:4px;background:#dad7cf}.bars i.on{background:var(--red)}
+.inner article{width:65%}.inner aside{width:31%}.inner #hint{position:relative;display:block;left:auto;margin:-14px auto 0;top:auto;max-width:100%;transform:rotate(-3deg)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cards button{text-align:left;font-weight:bold;font-size:15px}.cards img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:14px;display:block;margin-bottom:12px;transition:.3s}.cards button:hover img{transform:translateY(-6px)}.cards small{display:block;margin-top:6px;color:#68635b}.entry{border-top:1px solid #ccc7bf;padding:13px 0;line-height:1.5}.entry b{display:block}.entry small{float:right;margin-top:5px}dialog{background:#171717;color:white;border:none;border-radius:18px;text-align:center;padding:14px}dialog::backdrop{background:#000c}video{display:block;max-width:80vw;height:66vh;margin:10px auto}dialog p{color:white;margin:10px;font-size:15px}.enter{animation:up .45s ease-out}@keyframes up{from{opacity:0;transform:translateY(18px)}} 
+@media(max-width:800px){header{height:104px;flex-wrap:wrap}nav{order:3;width:100%;font-size:14px}.logo{font-size:30px}main{flex-direction:column;padding:30px 0;gap:32px;min-height:0}article,.inner article{width:100%}aside{width:min(90%,400px)}h1{font-size:20vw;margin:10px 0}h2{font-size:11vw}p{font-size:16px;margin:14px 0 20px}.primary,.pill{font-size:14px;padding:12px 16px}.star{font-size:44px}#hint{font-size:14px;padding:9px 13px}.inner aside{display:flex;align-items:center;width:100%;justify-content:center}.inner #stage{width:90px;margin:0}.inner #hint{margin:0 0 0 -5px;border-radius:20px 20px 20px 0}.inner .star,.bars{display:none}.cards{grid-template-columns:1fr 1fr}.cards img{aspect-ratio:1}.entry{font-size:15px}footer{height:76px}.entry small{letter-spacing:0}a{overflow-wrap:anywhere}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><link rel=stylesheet href=night.css>
+<header><button class=logo onclick="go(0)">VP<span>.</span></button><nav></nav><button id="sound" aria-label="Portfolio sound" aria-pressed="true" title="Toggle sound">🔊</button><button class=primary onclick="go(4)">Let’s talk</button><a class="chat" href="https://wa.me/918907448166" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 21l1.4-5A9.5 9.5 0 1 1 8 19.8Z"/><path fill="currentColor" stroke="none" d="M8 6.8q1-.5 1.5.5l1 2q.2.6-1 1.6 1 2.2 3.8 3.4l1.2-1.4 2.8 1.3q.5 2.9-2.8 2.8Q8 15.4 6.9 9.3 6.8 7.6 8 6.8"/></svg>Chat with me</a></header>
+<main><article></article><div class="avatarColumn"><aside><div id=stage role="button" tabindex="0" aria-label="Play character greeting" title="Play greeting"><img class="nextPose" alt="" src="next-pose.png"><img class="thanksPose" alt="" src="namaste.png"><div class="facePair"><img id=portrait src=vishak.png fetchpriority=high alt="Vishak P"><img class="smile" src="smile.png" alt=""></div><img class="pointing" src="point.png" alt=""><div class="waveArm" aria-hidden="true"><img class="forearm" src="right-hand.png" alt=""><img class="palm" src="right-hand.png" alt=""></div></div><div class=star>✦</div><button id=hint></button></aside></div></main>
+<footer><div id=count></div><div class=bars></div><div class=row><button aria-label=Previous onclick="go(n-1)">←</button><button aria-label=Next onclick="go(n+1)">→</button></div></footer>
+<dialog><button onclick="this.parentNode.close()">Close ×</button><video controls playsinline></video><p></p></dialog>
+<dialog id="reply" aria-labelledby="headline"><h3 id="headline"></h3><p></p><a class="primary" target="_blank" rel="noopener" href="https://wa.me/918907448166?text=Hi%20Vishak%2C%20let%27s%20discuss%20a%20role.">Contact me</a> <button class="pill" onclick="this.parentElement.close()">Close</button></dialog>
+<dialog id="gallery" aria-label="Poster viewer"><div class="row"><a target="_blank" rel="noopener">Full size</a><button onclick="galleryBox.close()">Close ×</button></div><img><div id="caption" aria-live="polite"></div><div class="row"><button onclick="showPoster(current-1)">Previous</button><span id="position"></span><button onclick="showPoster(current+1)">Next</button></div></dialog>
+<dialog id="reader" aria-label="Book sample"><div class="row"><a target="_blank" rel="noopener">Open PDF</a><button onclick="readerBox.close()">Close ×</button></div><div id="sheets"></div></dialog>
+<script>
+const $=s=>document.querySelector(s),labels=['Home','Work','Experience','Skills','Contact'],titles=['A place to study','From thread to cloth','The scholarship test','January admissions'],notes=['A presenter walks prospective students through the study space, from Wi-Fi and seating to fees.','A girl weaves a tribute to Gandhi. Close-ups of the thread and loom lead to the final reveal.','A scholarship notification changes the course of an aspirant’s journey from a rural home to the academy.','Malayalam captions and classroom footage invite students to join the January UPSC batch.']
+function rows(list){return list.map(([a,b,c])=>'<div class=entry><small>'+(c||'')+'</small><b>'+a+'</b>'+b+'</div>').join('')}
+const posters=[
+ ['1000311176','One-year civil services coaching'],
+ ['1000256551','CSAT Hacker 3.0'],
+ ['1000133701','Foundation batch admissions'],
+ ['1000268189','Mains Hacker orientation'],
+ ['1000268756','Civil service online batch']
+]
+const galleryBox=$('#gallery')
+let current=0,startX=null
+function showPoster(i){
+ current=(i+posters.length)%posters.length
+ const [file,title]=posters[current]
+ const img=$('#gallery img')
+ img.src='posters/'+file+'.webp'
+ img.alt=title+' campaign poster'
+ $('#gallery a').href=img.src
+ $('#caption').textContent=title
+ $('#position').textContent=(current+1)+' / '+posters.length
+ if(!galleryBox.open)galleryBox.showModal()
+ fx('tap')
+}
+galleryBox.ontouchstart=e=>startX=e.touches.length===1?e.touches[0].clientX:null
+galleryBox.ontouchend=e=>{
+ if(startX===null)return
+ const dx=e.changedTouches[0].clientX-startX
+ startX=null
+ if(Math.abs(dx)>55)showPoster(current+(dx<0?1:-1))
+}
+function category(i){
+ document.querySelectorAll('.categories button').forEach((btn,j)=>btn.setAttribute('aria-pressed',String(i===j)))
+ $('.cards').hidden=i!==0
+ $('.prints').hidden=i!==1
+ $('.books').hidden=i!==2
+ $('.formatting').hidden=i!==3
+ $('.games').hidden=i!==4
+ $('#brand').textContent=i===4?'Educational games':i===3?'Exam papers & book interiors':i===2?'PSC Prep Mate':'Dakshina Learnings'
+ fx('tap')
+}
+const prints='<div class="prints" hidden>'+posters.map(([file,title],i)=>'<button onclick="showPoster('+i+')"><img src="posters/'+file+'.webp" alt="">'+title+'</button>').join('')+'</div>'
+const readerBox=$('#reader')
+const guides=[['savings','Assistant Director of National Savings'],['si','Kerala PSC Sub Inspector Mains – Special Topics']]
+function sheet(id,page){return 'books/'+id+'/page-'+String(page).padStart(2,'0')+'.jpg'}
+function readBook(i){
+ const [id,title,count=10]=guides[i]
+ $('#reader a').href='books/'+id+'.pdf'
+ readerBox.setAttribute('aria-label',title)
+ $('#sheets').innerHTML=Array.from({length:count},(_,j)=>'<img loading="lazy" src="'+sheet(id,j+1)+'" alt="'+title+', page '+(j+1)+'">').join('')
+ readerBox.showModal()
+ readerBox.scrollTop=0
+ fx('page')
+}
+const books='<div class="books" hidden>'+guides.map(([id,title],i)=>'<button onclick="readBook('+i+')"><img src="'+sheet(id,1)+'" alt=""><strong>'+title+'</strong><span>Read 10-page sample</span></button>').join('')+'</div>'
+guides.push(['test','PTS-15 Revision Test',4,'Dakshina Learnings Civil Service Academy','Exam instructions and question layout'],['vigil','The Vigil of Kavita Rao',5,'Nexus Pages Publishing','Title page, contents and chapter layouts for Pooja Singh’s novel'])
+const formatting='<div class="books formatting" hidden>'+guides.slice(2).map(([id,title,count,client,detail],i)=>'<button onclick="readBook('+(i+2)+')"><img src="'+sheet(id,1)+'" alt=""><strong>'+title+'</strong><b>'+client+'</b><div>'+detail+'</div><span>View '+count+'-page sample</span></button>').join('')+'</div>'
+const games=`<div class="games" hidden>
+<a href="https://pscprepmate.cc.cd/" target="_blank" rel="noopener noreferrer">
+<small>Kerala PSC</small><strong>Pscprepmate Fort</strong>
+<div>Answer five questions to enter the fort. Unlock 12 subject doors to earn a virtual appointment letter.</div>
+<b>Play Pscprepmate Fort</b></a>
+<a href="https://upscgta7.cc.cd/" target="_blank" rel="noopener noreferrer">
+<small>UPSC</small><strong>Grand Test of Aspirants 2027</strong>
+<div>Pick a state to start revising. Explore history in Tamil Nadu, geography in Andhra Pradesh and more.</div>
+<b>Play UPSC GTA 7</b></a></div>`
+const highlights='<div class="highlights"><div><strong>4 years</strong>UPSC Civil Services coaching</div><div><strong>5 years</strong>Social media management and digital marketing</div></div>'
+$('.avatarColumn').insertAdjacentHTML('beforeend',highlights)
+const pages=[
+'<small><span>●</span> &nbsp; Creative portfolio　 /　 Kerala, India</small><h1>Vishak P<span>.</span></h1><h3 class="roles">Educator, Digital&nbsp;Marketer, Content&nbsp;Creator, Social&nbsp;Media&nbsp;Manager, AI&nbsp;Video&nbsp;Editing</h3><p>I create AI videos, manage social media, and run ad campaigns on Meta and Google. I also build online communities for students preparing for UPSC and PSC exams.</p><div class=actions><button class=primary onclick="go(1)">Start the tour　→</button><button class=pill onclick="go(2)">My experience</button></div>',
+'<small id="brand">Dakshina Learnings</small><h2>Selected work<span>.</span></h2><div class=categories><button aria-pressed="true" onclick="category(0)">Videos (4)</button><button aria-pressed="false" onclick="category(1)">Posters (5)</button><button aria-pressed="false" onclick="category(2)">Content Creation (2)</button><button aria-pressed="false" onclick="category(3)">Content Formatting (2)</button><button aria-pressed="false" onclick="category(4)">Apps &amp; Games (2)</button></div><div class=cards>'+titles.map((t,i)=>'<button onclick="play('+i+')"><img alt="" src="'+i+'.jpg">'+t+'<small>▶ '+['00:27','00:38','01:22','00:34'][i]+'</small></button>').join('')+'</div>'+prints+books+formatting+games,
+'<small>Education &amp; marketing</small><h2>Experience<span>.</span></h2>'+highlights+rows([['Dakshina Learnings','Social Media &amp; Marketing Manager. I lead social campaigns and coordinate the Prelims Hacker content team.','2024–Present'],['Freelance & Nexus Pages Publishing','AI video and digital marketing for clients, plus editing and formatting for Nexus Pages.','2026'],['Inaspera IAS & Pala Academy','Course coordination and educational content creation.','2022–23'],['Lead IAS','Managed social media and coordinated academic programmes.','2020–22'],['Inaspera IAS','Created educational content and managed social channels.','2019–20']]),
+'<small>Tools & background</small><h2>Skills<span>.</span></h2>'+rows([['Video production','Kling AI, Veo 3, ElevenLabs, CapCut, VN and Canva'],['Audience growth','Meta Ads, Telegram Ads and organic campaigns across Instagram, WhatsApp and YouTube.'],['Learning communities','I built PSC PrepMate, an AI-assisted study app, and manage a Telegram community for UPSC aspirants.'],['Education','M.Sc. Physics, Annamalai University (2018) · B.Sc. Physics, Kannur University (2014)'],['Languages','Malayalam, English and Hindi']]),
+'<small>Kasaragod / Kerala / India</small><h2>Let’s talk<span>.</span></h2><p>I’m open to social media and AI video roles.</p><div class=choices><button class=primary onclick="answer(true)">Yes, we’re hiring you!</button><div class=slot><button class=pill onclick="dodge(this)">Not hiring right now</button></div></div><a href="mailto:vishakpunnakkodan@gmail.com">vishakpunnakkodan@gmail.com ↗</a><br><br><button class=primary onclick="copyMail(this)">Copy email</button>']
+const reply=$('#reply')
+function answer(yes){
+ fx(yes?"win":"oops")
+ $('#headline').textContent=yes?'Thank you! I’d love to hear more.':'No worries!'
+ $('#reply p').textContent=yes?'Tell me about the role and what you’d like us to create together.':'I’ll keep an eye on my inbox for that offer letter, just in case. Thanks for stopping by, and have a great day!'
+ $('#reply a').hidden=!yes
+ reply.showModal()
+}
+async function dodge(btn){
+ if(btn.dataset.moving) return
+ const step=Number(btn.dataset.step||0)+1
+ if(step>3) return answer(false)
+ fx("slide")
+ btn.dataset.moving='true'
+ const from=btn.getBoundingClientRect()
+ btn.dataset.step=step
+ if(step===3) btn.scrollIntoView({block:'nearest',behavior:'instant'})
+ const to=btn.getBoundingClientRect()
+ if(btn.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+   const dx=from.left-to.left, dy=from.top-to.top
+   const motion=btn.animate([
+     {transform:'translate('+dx+'px,'+dy+'px)',width:from.width+'px'},
+     {transform:'translate(0,0)',width:to.width+'px'}
+   ],{duration:750,easing:'ease-in-out'})
+   await motion.finished.catch(()=>{})
+ }
+ if(step===3){
+   await new Promise(resolve=>setTimeout(resolve,300))
+   if(btn.isConnected && !reply.open) answer(false)
+ }
+ delete btn.dataset.moving
+}
+let n=0,d=$('dialog'),v=$('video')
+async function copyMail(b){try{await navigator.clipboard.writeText($('article a').textContent.split(' ')[0]);b.textContent='Email copied ✓'}catch{getSelection().selectAllChildren($('article a'));b.textContent='Select and copy email'}}
+function play(i){stopAudio();v.innerHTML='<source src="'+i+'.mp4" type='+'"video/mp4; codecs=avc1.64001F"><source src="'+i+'.webm" type="video/webm">';v.load();$('dialog p').textContent=notes[i];d.showModal();v.play().catch(()=>{})}
+d.onclose=()=>v.pause()
+let ready=false, enabled=true, ctx, output
+const samples={}
+const cues={hello:['hello',1,1],tap:['click',1,.2],wave:['bell',1,.38],page:['sweep',1.8,.48],slide:['sweep',1.35,.85],win:['bell',1.25,.75],oops:['bell',.72,.6]}
+function stopAudio(){
+ if(output){output.disconnect();output=null}
+}
+function unlock(){
+ if(!enabled || ctx) return
+ try{
+ ctx=new (window.AudioContext||window.webkitAudioContext)()
+ for(const key of ['hello','click','bell','sweep']){
+ samples[key]=fetch(key+'.mp3').then(r=>r.arrayBuffer()).then(data=>ctx.decodeAudioData(data)).catch(()=>null)
+ }
+ }catch{}
+}
+async function fx(name){
+ if(!enabled || !ready) return
+ unlock()
+ if(!ctx)return
+ try{
+ if(ctx.state!=='running')ctx.resume().catch(()=>{})
+ stopAudio()
+ const bus=output=ctx.createGain()
+ bus.connect(ctx.destination)
+ const [key,speed,level]=cues[name]
+ const data=await samples[key]
+ if(!data||bus!==output||!enabled)return
+ const source=ctx.createBufferSource()
+ source.buffer=data
+ bus.gain.value=level
+ source.playbackRate.value=speed
+ source.connect(bus)
+ if(name==='slide')source.playbackRate.linearRampToValueAtTime(1.55,ctx.currentTime+.65)
+ if(name==='oops')source.playbackRate.linearRampToValueAtTime(.38,ctx.currentTime+.48)
+ source.start()
+ }catch{}
+}
+const sound=$('#sound'),stage=$('#stage')
+function toggleAudio(on){
+ enabled=on
+ sound.textContent=on?'🔊':'🔇'
+ sound.setAttribute('aria-pressed',String(on))
+ try{localStorage.setItem('portfolioSound',String(on))}catch{}
+ if(!on)stopAudio()
+}
+try{toggleAudio(localStorage.getItem('portfolioSound')!=='false')}catch{}
+sound.onclick=()=>{toggleAudio(!enabled);if(enabled)fx(n===0?'hello':'wave')}
+stage.onclick=()=>{if(n){$("#hint").click();return}toggleAudio(true);dispatchEvent(new Event('guide'));fx('hello')}
+stage.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();stage.click()}}
+document.addEventListener('click',e=>{
+ if(e.target.closest('.pill:not(.slot button),a,dialog button,#hint,.logo,nav button,header .primary,footer button,.actions button'))fx('tap')
+},true)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopAudio()})
+function go(i){if(ready) fx(i===0?"wave":"page");n=(i+5)%5;document.body.className=n===4?'inner contact':n?'inner':'';$('nav').innerHTML=labels.slice(0,4).map((l,j)=>'<button class="'+(j===n?'active':'')+'" onclick="go('+j+')">'+l+'</button>').join('');$('article').innerHTML='<div class=enter>'+pages[n]+'</div>';$('#hint').textContent=['Take a tour','Next, my experience →','Explore my skills →','Get in touch →','Are you thinking of hiring me?'][n];stage.title=n?$('#hint').textContent:'Play greeting';stage.setAttribute('aria-label',stage.title);$('#count').textContent='0'+(n+1)+' / 05　'+labels[n];$('.bars').innerHTML=labels.map((_,j)=>'<i class="'+(n===j?'on':'')+'"></i>').join('');dispatchEvent(new Event('guide'));scrollTo(0,0)}
+$('#hint').onclick=()=>n===4?$('.choices button').focus():go(n+1);onkeydown=e=>{if(readerBox.open)return;if(galleryBox.open){if(e.key==="ArrowLeft"||e.key==="ArrowRight")showPoster(current+(e.key==="ArrowLeft"?-1:1));return}if(!d.open&&!reply.open&&['ArrowLeft','ArrowRight'].includes(e.key))go(n+(e.key==='ArrowLeft'?-1:1))};go(0);ready=true
+</script><script src="portrait.js?v=3"></script></html><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7029b5bfff29cda',t:'MTc5ODMxNDU0Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7029b5bfff29cda',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
